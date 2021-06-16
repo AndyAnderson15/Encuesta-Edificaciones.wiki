@@ -1,2 +1,9 @@
-
+![](https://github.com/AndyAnderson15/Encuesta-Edificaciones/blob/master/wiki_images/wiki.jpg)
 # Bienvenidos a la Wiki del Proyecto Integrador Encuesta-Edificaciones
+## Introducción
+La pagina web tiene acceso a la base de datos sobre las encuestas. La Web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y gráficas básicas de los reportes.
+## Indice General
+* 1
+* 2
+* 3 
+
