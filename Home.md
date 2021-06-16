@@ -3,7 +3,7 @@
 ## Introducción
 La pagina web tiene acceso a la base de datos sobre las encuestas. La Web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y gráficas básicas de los reportes.
 ## Indice General
-* 1
+*  <p>Perfil - <a href="https://github.com/AndyAnderson15/Encuesta-Edificaciones/wiki/Desarolladores-%F0%9F%92%BB">Desarolladores</a></p>
 * 2
 * 3 
 
